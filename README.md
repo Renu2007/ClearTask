@@ -21,3 +21,5 @@ A smart task management website built using React and Supabase.
 2. Run npm install.
 3. Configure Supabase environment variables.
 4. Run npm run dev.
+## Project Update
+This project is maintained using Git for version control and tracking changes.
